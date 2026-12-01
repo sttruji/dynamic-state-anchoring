@@ -1,0 +1,176 @@
+ASDiv confirmation; noninferiority margin 2.0 points
+
+== simcot-gpt2 (n=2031)
+    plain        6:  995  12:  953  24:  917
+    keep_first   12:  995  24:  994
+    dedup_soft   12: 1020  24: 1020
+    shift        6:  994
+  D1 plain@24 vs plain@6: 917 vs 995 of 2031; +25/-103, p=1.93e-12, difference -3.8 points [-4.9, -2.8]
+  => D1 holds
+  D2 (primary) dedup_soft@24 vs plain@24: 1020 vs 917 of 2031; +134/-31, p=1.83e-16, difference +5.1 points [+3.9, +6.3]
+  D2 (primary) dedup_soft@24 vs plain@6: 1020 vs 995 of 2031; +39/-14, p=0.000802, difference +1.2 points [+0.5, +1.9]
+  => D2 (primary) holds
+  D3 keep_first@24 vs plain@24: 994 vs 917 of 2031; +102/-25, p=3.12e-12, difference +3.8 points [+2.7, +4.9]
+  D3 keep_first@24 vs plain@6: 994 vs 995 of 2031; +1/-2, p=1, difference -0.0 points [-0.2, +0.1]
+  => D3 holds
+  G dedup_soft@12 vs plain@6: 1020 vs 995 of 2031; +38/-13, p=0.000621, difference +1.2 points [+0.5, +1.9]
+  G dedup_soft@24 vs plain@6: 1020 vs 995 of 2031; +39/-14, p=0.000802, difference +1.2 points [+0.5, +1.9]
+  => G (Bonferroni over 2, p < 0.025): a deeper policy beats 6 steps
+  G-S dedup_soft@24 vs plain@6: 1020 vs 995 of 2031; +39/-14, p=0.000802, difference +1.2 points [+0.5, +1.9]
+  => G-S passes: the SVAMP gain replicates
+  descriptive split (points): total -3.8 = position -0.0 + content -3.8
+ sensitivity: without the 117 problems related to SVAMP (n=1914)
+  D1 plain@24 vs plain@6: 839 vs 914 of 1914; +24/-99, p=5.17e-12, difference -3.9 points [-5.0, -2.8]
+  => D1 holds
+  D2 (primary) dedup_soft@24 vs plain@24: 936 vs 839 of 1914; +127/-30, p=2.09e-15, difference +5.1 points [+3.8, +6.3]
+  D2 (primary) dedup_soft@24 vs plain@6: 936 vs 914 of 1914; +36/-14, p=0.0026, difference +1.1 points [+0.4, +1.9]
+  => D2 (primary) holds
+  D3 keep_first@24 vs plain@24: 913 vs 839 of 1914; +98/-24, p=8.34e-12, difference +3.9 points [+2.7, +5.0]
+  D3 keep_first@24 vs plain@6: 913 vs 914 of 1914; +1/-2, p=1, difference -0.1 points [-0.2, +0.1]
+  => D3 holds
+  G dedup_soft@12 vs plain@6: 936 vs 914 of 1914; +35/-13, p=0.00209, difference +1.1 points [+0.4, +1.9]
+  G dedup_soft@24 vs plain@6: 936 vs 914 of 1914; +36/-14, p=0.0026, difference +1.1 points [+0.4, +1.9]
+  => G (Bonferroni over 2, p < 0.025): a deeper policy beats 6 steps
+  G-S dedup_soft@24 vs plain@6: 936 vs 914 of 1914; +36/-14, p=0.0026, difference +1.1 points [+0.4, +1.9]
+  => G-S passes: the SVAMP gain replicates
+  descriptive split (points): total -3.9 = position -0.1 + content -3.9
+
+== codi-gpt2 (n=2031)
+    plain        6: 1007  12:  982  24:  956
+    keep_first   12: 1003  24:  996
+    dedup_soft   12: 1006  24: 1000
+    shift        6:  996
+  D1 plain@24 vs plain@6: 956 vs 1007 of 2031; +42/-93, p=1.35e-05, difference -2.5 points [-3.6, -1.4]
+  => D1 holds
+  D2 (primary) dedup_soft@24 vs plain@24: 1000 vs 956 of 2031; +109/-65, p=0.00106, difference +2.2 points [+0.9, +3.4]
+  D2 (primary) dedup_soft@24 vs plain@6: 1000 vs 1007 of 2031; +45/-52, p=0.543, difference -0.3 points [-1.3, +0.6]
+  => D2 (primary) holds
+  D3 keep_first@24 vs plain@24: 996 vs 956 of 2031; +85/-45, p=0.000572, difference +2.0 points [+0.9, +3.1]
+  D3 keep_first@24 vs plain@6: 996 vs 1007 of 2031; +0/-11, p=0.000977, difference -0.5 points [-0.9, -0.2]
+  => D3 holds
+  G dedup_soft@12 vs plain@6: 1006 vs 1007 of 2031; +47/-48, p=1, difference -0.0 points [-1.0, +0.9]
+  G dedup_soft@24 vs plain@6: 1000 vs 1007 of 2031; +45/-52, p=0.543, difference -0.3 points [-1.3, +0.6]
+  => G (Bonferroni over 2, p < 0.025): no deeper policy beats 6 steps
+  descriptive split (points): total -2.5 = position -0.5 + content -2.0
+ sensitivity: without the 117 problems related to SVAMP (n=1914)
+  D1 plain@24 vs plain@6: 875 vs 925 of 1914; +42/-92, p=1.87e-05, difference -2.6 points [-3.8, -1.4]
+  => D1 holds
+  D2 (primary) dedup_soft@24 vs plain@24: 920 vs 875 of 1914; +108/-63, p=0.000719, difference +2.4 points [+1.0, +3.7]
+  D2 (primary) dedup_soft@24 vs plain@6: 920 vs 925 of 1914; +45/-50, p=0.682, difference -0.3 points [-1.3, +0.7]
+  => D2 (primary) holds
+  D3 keep_first@24 vs plain@24: 914 vs 875 of 1914; +84/-45, p=0.000756, difference +2.0 points [+0.9, +3.2]
+  D3 keep_first@24 vs plain@6: 914 vs 925 of 1914; +0/-11, p=0.000977, difference -0.6 points [-0.9, -0.2]
+  => D3 holds
+  G dedup_soft@12 vs plain@6: 926 vs 925 of 1914; +47/-46, p=1, difference +0.1 points [-0.9, +1.0]
+  G dedup_soft@24 vs plain@6: 920 vs 925 of 1914; +45/-50, p=0.682, difference -0.3 points [-1.3, +0.7]
+  => G (Bonferroni over 2, p < 0.025): no deeper policy beats 6 steps
+  descriptive split (points): total -2.6 = position -0.6 + content -2.0
+
+== codi-llama1b (n=2031)
+    plain        6: 1406  12: 1407  24: 1380
+    keep_first   12: 1396  24: 1377
+    dedup_soft   12: 1402  24: 1384
+    shift        6: 1377
+    anchor       12: 1409  24: 1398
+    dedup_anchor 12: 1409  24: 1406
+  D1 plain@24 vs plain@6: 1380 vs 1406 of 2031; +30/-56, p=0.00667, difference -1.3 points [-2.2, -0.4]
+  => D1 holds
+  R1 (primary) dedup_anchor@24 vs plain@24: 1406 vs 1380 of 2031; +51/-25, p=0.00384, difference +1.3 points [+0.4, +2.1]
+  R1 (primary) dedup_anchor@24 vs plain@6: 1406 vs 1406 of 2031; +8/-8, p=1, difference +0.0 points [-0.4, +0.4]
+  => R1 (primary) holds
+  D3 keep_first@24 vs plain@24: 1377 vs 1380 of 2031; +31/-34, p=0.804, difference -0.1 points [-0.9, +0.6]
+  D3 keep_first@24 vs plain@6: 1377 vs 1406 of 2031; +27/-56, p=0.00193, difference -1.4 points [-2.3, -0.6]
+  => D3 fails
+  D2 dedup_soft@24 vs plain@24: 1384 vs 1380 of 2031; +24/-20, p=0.652, difference +0.2 points [-0.4, +0.8]
+  D2 dedup_soft@24 vs plain@6: 1384 vs 1406 of 2031; +25/-47, p=0.0128, difference -1.1 points [-1.9, -0.3]
+  => D2 fails
+  R2 anchor@24 vs plain@24: 1398 vs 1380 of 2031; +44/-26, p=0.0414, difference +0.9 points [+0.1, +1.7]
+  R2 anchor@24 vs plain@6: 1398 vs 1406 of 2031; +15/-23, p=0.256, difference -0.4 points [-1.0, +0.2]
+  => R2 holds
+  G dedup_soft@12 vs plain@6: 1402 vs 1406 of 2031; +19/-23, p=0.644, difference -0.2 points [-0.8, +0.4]
+  G dedup_soft@24 vs plain@6: 1384 vs 1406 of 2031; +25/-47, p=0.0128, difference -1.1 points [-1.9, -0.3]
+  G dedup_anchor@12 vs plain@6: 1409 vs 1406 of 2031; +8/-5, p=0.581, difference +0.1 points [-0.2, +0.5]
+  G dedup_anchor@24 vs plain@6: 1406 vs 1406 of 2031; +8/-8, p=1, difference +0.0 points [-0.4, +0.4]
+  => G (Bonferroni over 4, p < 0.0125): no deeper policy beats 6 steps
+  descriptive split (points): total -1.3 = position -1.4 + content +0.1
+ sensitivity: without the 117 problems related to SVAMP (n=1914)
+  D1 plain@24 vs plain@6: 1276 vs 1301 of 1914; +30/-55, p=0.00884, difference -1.3 points [-2.2, -0.4]
+  => D1 holds
+  R1 (primary) dedup_anchor@24 vs plain@24: 1301 vs 1276 of 1914; +50/-25, p=0.00523, difference +1.3 points [+0.4, +2.2]
+  R1 (primary) dedup_anchor@24 vs plain@6: 1301 vs 1301 of 1914; +8/-8, p=1, difference +0.0 points [-0.4, +0.4]
+  => R1 (primary) holds
+  D3 keep_first@24 vs plain@24: 1273 vs 1276 of 1914; +31/-34, p=0.804, difference -0.2 points [-1.0, +0.7]
+  D3 keep_first@24 vs plain@6: 1273 vs 1301 of 1914; +27/-55, p=0.00264, difference -1.5 points [-2.4, -0.5]
+  => D3 fails
+  D2 dedup_soft@24 vs plain@24: 1280 vs 1276 of 1914; +24/-20, p=0.652, difference +0.2 points [-0.5, +0.9]
+  D2 dedup_soft@24 vs plain@6: 1280 vs 1301 of 1914; +25/-46, p=0.017, difference -1.1 points [-2.0, -0.2]
+  => D2 fails
+  R2 anchor@24 vs plain@24: 1293 vs 1276 of 1914; +43/-26, p=0.0533, difference +0.9 points [+0.0, +1.7]
+  R2 anchor@24 vs plain@6: 1293 vs 1301 of 1914; +15/-23, p=0.256, difference -0.4 points [-1.0, +0.2]
+  => R2 fails
+  G dedup_soft@12 vs plain@6: 1298 vs 1301 of 1914; +19/-22, p=0.755, difference -0.2 points [-0.8, +0.5]
+  G dedup_soft@24 vs plain@6: 1280 vs 1301 of 1914; +25/-46, p=0.017, difference -1.1 points [-2.0, -0.2]
+  G dedup_anchor@12 vs plain@6: 1304 vs 1301 of 1914; +8/-5, p=0.581, difference +0.2 points [-0.2, +0.5]
+  G dedup_anchor@24 vs plain@6: 1301 vs 1301 of 1914; +8/-8, p=1, difference +0.0 points [-0.4, +0.4]
+  => G (Bonferroni over 4, p < 0.0125): no deeper policy beats 6 steps
+  descriptive split (points): total -1.3 = position -1.5 + content +0.2
+
+== simcot-llama1b (n=2031)
+    plain        6: 1396  12: 1389  24: 1347
+    keep_first   12: 1384  24: 1381
+    dedup_soft   12: 1386  24: 1362
+    shift        6: 1381
+    anchor       12: 1388  24: 1385
+    dedup_anchor 12: 1389  24: 1383
+  D1 plain@24 vs plain@6: 1347 vs 1396 of 2031; +23/-72, p=4.76e-07, difference -2.4 points [-3.3, -1.5]
+  => D1 holds
+  R1 (primary) dedup_anchor@24 vs plain@24: 1383 vs 1347 of 2031; +59/-23, p=8.72e-05, difference +1.8 points [+0.9, +2.6]
+  R1 (primary) dedup_anchor@24 vs plain@6: 1383 vs 1396 of 2031; +13/-26, p=0.0533, difference -0.6 points [-1.2, -0.0]
+  => R1 (primary) holds
+  D3 keep_first@24 vs plain@24: 1381 vs 1347 of 2031; +60/-26, p=0.000317, difference +1.7 points [+0.8, +2.6]
+  D3 keep_first@24 vs plain@6: 1381 vs 1396 of 2031; +34/-49, p=0.124, difference -0.7 points [-1.6, +0.1]
+  => D3 holds
+  D2 dedup_soft@24 vs plain@24: 1362 vs 1347 of 2031; +40/-25, p=0.0817, difference +0.7 points [-0.0, +1.5]
+  D2 dedup_soft@24 vs plain@6: 1362 vs 1396 of 2031; +29/-63, p=0.000509, difference -1.7 points [-2.6, -0.8]
+  => D2 fails
+  R2 anchor@24 vs plain@24: 1385 vs 1347 of 2031; +55/-17, p=8.14e-06, difference +1.9 points [+1.1, +2.7]
+  R2 anchor@24 vs plain@6: 1385 vs 1396 of 2031; +22/-33, p=0.177, difference -0.5 points [-1.3, +0.2]
+  => R2 holds
+  G dedup_soft@12 vs plain@6: 1386 vs 1396 of 2031; +16/-26, p=0.164, difference -0.5 points [-1.1, +0.1]
+  G dedup_soft@24 vs plain@6: 1362 vs 1396 of 2031; +29/-63, p=0.000509, difference -1.7 points [-2.6, -0.8]
+  G dedup_anchor@12 vs plain@6: 1389 vs 1396 of 2031; +7/-14, p=0.189, difference -0.3 points [-0.8, +0.1]
+  G dedup_anchor@24 vs plain@6: 1383 vs 1396 of 2031; +13/-26, p=0.0533, difference -0.6 points [-1.2, -0.0]
+  => G (Bonferroni over 4, p < 0.0125): no deeper policy beats 6 steps
+  descriptive split (points): total -2.4 = position -0.7 + content -1.7
+ sensitivity: without the 117 problems related to SVAMP (n=1914)
+  D1 plain@24 vs plain@6: 1244 vs 1289 of 1914; +23/-68, p=2.52e-06, difference -2.4 points [-3.3, -1.4]
+  => D1 holds
+  R1 (primary) dedup_anchor@24 vs plain@24: 1278 vs 1244 of 1914; +57/-23, p=0.000183, difference +1.8 points [+0.9, +2.7]
+  R1 (primary) dedup_anchor@24 vs plain@6: 1278 vs 1289 of 1914; +13/-24, p=0.0989, difference -0.6 points [-1.2, +0.0]
+  => R1 (primary) holds
+  D3 keep_first@24 vs plain@24: 1277 vs 1244 of 1914; +59/-26, p=0.000447, difference +1.7 points [+0.8, +2.7]
+  D3 keep_first@24 vs plain@6: 1277 vs 1289 of 1914; +34/-46, p=0.219, difference -0.6 points [-1.5, +0.3]
+  => D3 holds
+  D2 dedup_soft@24 vs plain@24: 1259 vs 1244 of 1914; +40/-25, p=0.0817, difference +0.8 points [-0.0, +1.6]
+  D2 dedup_soft@24 vs plain@6: 1259 vs 1289 of 1914; +29/-59, p=0.00182, difference -1.6 points [-2.5, -0.6]
+  => D2 fails
+  R2 anchor@24 vs plain@24: 1279 vs 1244 of 1914; +52/-17, p=2.93e-05, difference +1.8 points [+1.0, +2.7]
+  R2 anchor@24 vs plain@6: 1279 vs 1289 of 1914; +22/-32, p=0.22, difference -0.5 points [-1.3, +0.2]
+  => R2 holds
+  G dedup_soft@12 vs plain@6: 1283 vs 1289 of 1914; +16/-22, p=0.418, difference -0.3 points [-0.9, +0.3]
+  G dedup_soft@24 vs plain@6: 1259 vs 1289 of 1914; +29/-59, p=0.00182, difference -1.6 points [-2.5, -0.6]
+  G dedup_anchor@12 vs plain@6: 1284 vs 1289 of 1914; +7/-12, p=0.359, difference -0.3 points [-0.7, +0.2]
+  G dedup_anchor@24 vs plain@6: 1278 vs 1289 of 1914; +13/-24, p=0.0989, difference -0.6 points [-1.2, +0.0]
+  => G (Bonferroni over 4, p < 0.0125): no deeper policy beats 6 steps
+  descriptive split (points): total -2.4 = position -0.6 + content -1.7
+
+What the paper may claim (full ASDiv set)
+  simcot-gpt2: drift yes, D2 holds, deeper beats 6 yes
+  codi-gpt2: drift yes, D2 holds, deeper beats 6 no
+  codi-llama1b: drift yes, R1 holds, deeper beats 6 no
+  simcot-llama1b: drift yes, R1 holds, deeper beats 6 no
+  The repair is confirmed on an untouched set: yes
+  Re-anchoring is confirmed at 1B: yes
+  No deeper policy beats 6 steps: NOT confirmed
+  SIM-CoT GPT-2's SVAMP gain from soft dedup at 24 steps replicates (G-S): yes
+  Sensitivity (without SVAMP-related problems) agrees on drift and the primary rule: yes

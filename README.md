@@ -22,6 +22,10 @@ accuracy at depth on four checkpoints. Nothing tested turns the extra depth into
 - **A matching training-free repair holds depth.** Soft deduplication on GPT-2, and soft deduplication plus re-anchoring
   the answer at 1B, keep accuracy at 24 steps within 2 points of the 6-step score on all four models.
 - **Repair, not gain.** No policy, trained gate or further fine-tuning turns the extra depth into accuracy.
+- **Confirmed on an untouched set.** On 2,031 ASDiv problems, scored under a plan frozen beforehand, all four models
+  drift and every repair holds, re-anchoring included. The one exception to "repair, not gain" is small: SIM-CoT GPT-2
+  with soft dedup at 24 steps beats 6 steps by 1.2 points, replicating its SVAMP gain
+  ([results](results/latent_gate/confirm/README.md)).
 
 ## How the project got there
 
@@ -171,8 +175,8 @@ A separate track tried methods meant to raise accuracy above the 6-step score; i
 - [results/leaderboard.csv](results/leaderboard.csv): benchmark rows for the baselines and the original DSA arms.
 - [results/codi_trail/](results/codi_trail): the CODI trail's preregistration, dynamics plan and outputs.
 - [results/latent_gate/](results/latent_gate): `simcot_probe/`, `copy_test/`, `stage0/`, `stage1/` and `heldout_scale/`,
-  with their plans, records and reports. `confirm/` holds the frozen plan for confirming the repair on ASDiv, a set no
-  earlier run touched; it has not run yet.
+  with their plans, records and reports. `confirm/` confirms the repair on ASDiv, a set no earlier run touched
+  ([results](results/latent_gate/confirm/README.md)).
 - [provenance/](provenance): hashes and verification records for the original implementation and data.
 
 **Infrastructure and history**
@@ -218,7 +222,7 @@ The GPU runs used Colab notebooks; each notebook's first cell says which runtime
 | Stage 1 | [DSA_Latent_Gate_Stage1_Colab.ipynb](notebooks/DSA_Latent_Gate_Stage1_Colab.ipynb) |
 | Held-out and scale, Parts A and B | [DSA_Latent_Gate_HeldOut_Scale_Colab.ipynb](notebooks/DSA_Latent_Gate_HeldOut_Scale_Colab.ipynb) |
 | Amendment 1, B3 and Part C | [DSA_Latent_Gate_Anchor_PartC_Colab.ipynb](notebooks/DSA_Latent_Gate_Anchor_PartC_Colab.ipynb), [DSA_Latent_Gate_PartC_Colab.ipynb](notebooks/DSA_Latent_Gate_PartC_Colab.ipynb) (Part C only) |
-| Confirmation on ASDiv ([plan](results/latent_gate/confirm/PLAN.md); not yet run) | [DSA_Latent_Gate_Confirm_Colab.ipynb](notebooks/DSA_Latent_Gate_Confirm_Colab.ipynb) |
+| Confirmation on ASDiv ([plan](results/latent_gate/confirm/PLAN.md), [results](results/latent_gate/confirm/README.md)) | [DSA_Latent_Gate_Confirm_Colab.ipynb](notebooks/DSA_Latent_Gate_Confirm_Colab.ipynb) |
 
 The CODI trail, the copy test and Stage 0 ran locally on Apple MPS; their commands are in
 [CODI_TRAIL.md](docs/CODI_TRAIL.md#reproduce) and [scripts/latent_gate/evidence/README.md](scripts/latent_gate/evidence/README.md),

@@ -1,0 +1,129 @@
+{
+ "claims": {
+  "G-S": true,
+  "confirmed": true,
+  "no_drift": [],
+  "no_gain": false,
+  "not_replicated": [],
+  "reanchoring_confirmed": true,
+  "sensitivity_agrees": true
+ },
+ "models": {
+  "codi-gpt2": {
+   "D3": true,
+   "drift": true,
+   "gain": false,
+   "n": 2031,
+   "primary": true,
+   "primary_rule": "D2",
+   "split": {
+    "content": -1.9694731659281144,
+    "position": -0.5416051206302315,
+    "total": -2.511078286558346
+   }
+  },
+  "codi-llama1b": {
+   "D2": false,
+   "D3": false,
+   "R2": true,
+   "drift": true,
+   "gain": false,
+   "n": 2031,
+   "primary": true,
+   "primary_rule": "R1",
+   "split": {
+    "content": 0.14771048744460857,
+    "position": -1.427868045297883,
+    "total": -1.2801575578532742
+   }
+  },
+  "simcot-gpt2": {
+   "D3": true,
+   "G-S": true,
+   "drift": true,
+   "gain": true,
+   "n": 2031,
+   "primary": true,
+   "primary_rule": "D2",
+   "split": {
+    "content": -3.79123584441162,
+    "position": -0.04923682914820286,
+    "total": -3.8404726735598227
+   }
+  },
+  "simcot-llama1b": {
+   "D2": false,
+   "D3": true,
+   "R2": true,
+   "drift": true,
+   "gain": false,
+   "n": 2031,
+   "primary": true,
+   "primary_rule": "R1",
+   "split": {
+    "content": -1.674052191038897,
+    "position": -0.7385524372230428,
+    "total": -2.4126046282619398
+   }
+  }
+ },
+ "sensitivity": {
+  "codi-gpt2": {
+   "D3": true,
+   "drift": true,
+   "gain": false,
+   "n": 1914,
+   "primary": true,
+   "primary_rule": "D2",
+   "split": {
+    "content": -2.037617554858934,
+    "position": -0.5747126436781609,
+    "total": -2.612330198537095
+   }
+  },
+  "codi-llama1b": {
+   "D2": false,
+   "D3": false,
+   "R2": false,
+   "drift": true,
+   "gain": false,
+   "n": 1914,
+   "primary": true,
+   "primary_rule": "R1",
+   "split": {
+    "content": 0.1567398119122257,
+    "position": -1.4629049111807733,
+    "total": -1.3061650992685474
+   }
+  },
+  "simcot-gpt2": {
+   "D3": true,
+   "G-S": true,
+   "drift": true,
+   "gain": true,
+   "n": 1914,
+   "primary": true,
+   "primary_rule": "D2",
+   "split": {
+    "content": -3.8662486938349003,
+    "position": -0.052246603970741906,
+    "total": -3.918495297805643
+   }
+  },
+  "simcot-llama1b": {
+   "D2": false,
+   "D3": true,
+   "R2": true,
+   "drift": true,
+   "gain": false,
+   "n": 1914,
+   "primary": true,
+   "primary_rule": "R1",
+   "split": {
+    "content": -1.7241379310344827,
+    "position": -0.6269592476489028,
+    "total": -2.3510971786833856
+   }
+  }
+ }
+}
