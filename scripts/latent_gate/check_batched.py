@@ -12,6 +12,7 @@ parser = argparse.ArgumentParser()
 parser.add_argument("batched", type=Path)
 parser.add_argument("reference", type=Path)
 parser.add_argument("--threshold", type=float, default=0.99)
+parser.add_argument("--name", default="E1", help="the check's name in the verdict (the confirmation study uses C2)")
 args = parser.parse_args()
 load = lambda path: {r["id"]: r for r in map(json.loads, path.read_text().splitlines())}
 batched, reference = load(args.batched), load(args.reference)
@@ -29,5 +30,6 @@ for policy in shared:
         if share < args.threshold:
             failed.append(f"{policy}@{depth}")
 if failed:
-    raise SystemExit(f"E1 fails below {args.threshold:.0%}: {', '.join(failed)}; use the batch-1 evaluator")
-print(f"E1 passes: every shared policy and depth agrees on at least {args.threshold:.0%} of questions")
+    hint = "; use the batch-1 evaluator" if args.name == "E1" else ""
+    raise SystemExit(f"{args.name} fails below {args.threshold:.0%}: {', '.join(failed)}{hint}")
+print(f"{args.name} passes: every shared policy and depth agrees on at least {args.threshold:.0%} of questions")

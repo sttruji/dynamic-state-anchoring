@@ -10,6 +10,7 @@ Splits follow the proposal (section 4.2):
   in-distribution    gsm8k_test                                (eval/, needs --test)
   out-of-distribution svamp, gsm_hard, multiarith              (eval/, needs --test)
   commonsense         csqa (CommonsenseQA-CoT validation)       (eval/, needs --test)
+  confirmation        asdiv (ASDiv v1.0 minus prior overlap)    (eval/, needs --test)
   overfit fixture    overfit32: the reviewed 32 TRAIN questions from
                      provenance/mps_experiment_plan_20261019.json, with its one
                      reviewed annotation override applied.
@@ -19,6 +20,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 from typing import Any
 
@@ -48,6 +50,8 @@ EVAL_DATASETS: dict[str, dict[str, Any]] = {
     "gsm_hard": {"answer_type": "numeric", "test": True, "about": "GSM-Hard, out-of-distribution"},
     "multiarith": {"answer_type": "numeric", "test": True, "about": "MultiArith, out-of-distribution"},
     "csqa": {"answer_type": "choice", "test": True, "about": "CommonsenseQA-CoT validation (CODI's test protocol)"},
+    "asdiv": {"answer_type": "numeric", "test": True,
+              "about": "ASDiv v1.0, one-number answers, minus overlap with every set used before (confirmation set)"},
 }
 SUITES = {
     "overfit": ["overfit32"],
@@ -301,10 +305,60 @@ def build_hf(data_dir: Path, name: str, *, with_train: bool) -> dict[str, list[d
     raise ValueError(f"no normalizer for {name}")
 
 
+# ---------------------------------------------------------------- ASDiv (confirmation set)
+# The original v1.0 release (Miao et al., 2020), pinned by commit and hash. Which rows are kept is frozen in
+# provenance/asdiv_overlap.json by scripts/latent_gate/confirm_overlap.py; see results/latent_gate/confirm/PLAN.md.
+
+ASDIV_SOURCE = {
+    "url": "https://raw.githubusercontent.com/chaochun/nlu-asdiv-dataset/"
+           "883f90a9a65bf00304ba8f37423910fe743abc47/dataset/ASDiv.xml",
+    "sha256": "ef8904068482919ac48c8eeaaf6df344b8a308ba66d048c2d4d87eab82dc4929",
+    "bytes": 947401,
+}
+ASDIV_OVERLAP = REPOSITORY / "provenance" / "asdiv_overlap.json"
+ASDIV_NUMERIC = re.compile(r"^(-?\d+(?:\.\d+)?)(?:\s+\(.*\))?$")
+
+
+def asdiv_problems(path: Path) -> list[dict]:
+    """Every ASDiv problem in file order; the question is Body + " " + Question, whitespace collapsed."""
+    import xml.etree.ElementTree as ET
+
+    def text(problem, tag: str) -> str:
+        return " ".join((problem.findtext(tag) or "").split())
+
+    return [{"source_id": problem.get("ID"), "grade": problem.get("Grade"),
+             "solution_type": text(problem, "Solution-Type"),
+             "question": f"{text(problem, 'Body')} {text(problem, 'Question')}", "answer": text(problem, "Answer")}
+            for problem in ET.parse(path).getroot().iter("Problem")]
+
+
+def ensure_asdiv(data_dir: Path) -> Path:
+    from dsa.data.pilot_prepare import download_verified
+
+    path = data_dir / "raw" / "asdiv" / "ASDiv.xml"
+    download_verified(ASDIV_SOURCE["url"], path, ASDIV_SOURCE)
+    return path
+
+
+def build_asdiv(data_dir: Path) -> dict[str, list[dict]]:
+    excluded = {entry["source_id"] for entry in json.loads(ASDIV_OVERLAP.read_text(encoding="utf-8"))["excluded"]}
+    rows = []
+    for number, problem in enumerate(asdiv_problems(ensure_asdiv(data_dir)), 1):
+        if problem["source_id"] in excluded:
+            continue
+        match = ASDIV_NUMERIC.match(problem["answer"])
+        if not match:
+            raise ValueError(f"ASDiv {problem['source_id']} has no one-number answer but is not excluded")
+        rows.append(_eval_row("asdiv", "all", number, problem["question"], _number(match.group(1)))
+                    | {"source_id": problem["source_id"], "solution_type": problem["solution_type"]})
+    return {"eval/asdiv.jsonl": rows}
+
+
 def build_all(data_dir: Path, *, with_train: bool = True) -> dict[str, list[dict]]:
     outputs = build_gsm8k_aug(data_dir, with_train=with_train)
     for name in HF_SOURCES:
         outputs.update(build_hf(data_dir, name, with_train=with_train))
+    outputs.update(build_asdiv(data_dir))
     return outputs
 
 

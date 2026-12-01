@@ -1,5 +1,9 @@
 {
   "files": {
+    "eval/asdiv.jsonl": {
+      "rows": 2031,
+      "sha256": "788bc73eeca31316bfa20cfbc902e29a0aad110b8a9bc796dd17f17ffdabf219"
+    },
     "eval/csqa.jsonl": {
       "rows": 1221,
       "sha256": "b3842c5699b3cb001f1cec07144c240d1cc65f1c8aa5345c6d8c10f38b6bcc70"
@@ -51,6 +55,7 @@
   },
   "schema": "dsa_bench_data_lock_v1",
   "train_eval_overlap": {
+    "eval/asdiv.jsonl": 0,
     "eval/csqa.jsonl": 0,
     "eval/dev64.jsonl": 0,
     "eval/gsm8k_test.jsonl": 0,
