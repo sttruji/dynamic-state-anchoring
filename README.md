@@ -171,7 +171,8 @@ A separate track tried methods meant to raise accuracy above the 6-step score; i
 - [results/leaderboard.csv](results/leaderboard.csv): benchmark rows for the baselines and the original DSA arms.
 - [results/codi_trail/](results/codi_trail): the CODI trail's preregistration, dynamics plan and outputs.
 - [results/latent_gate/](results/latent_gate): `simcot_probe/`, `copy_test/`, `stage0/`, `stage1/` and `heldout_scale/`,
-  with their plans, records and reports.
+  with their plans, records and reports. `confirm/` holds the frozen plan for confirming the repair on ASDiv, a set no
+  earlier run touched; it has not run yet.
 - [provenance/](provenance): hashes and verification records for the original implementation and data.
 
 **Infrastructure and history**
@@ -217,6 +218,7 @@ The GPU runs used Colab notebooks; each notebook's first cell says which runtime
 | Stage 1 | [DSA_Latent_Gate_Stage1_Colab.ipynb](notebooks/DSA_Latent_Gate_Stage1_Colab.ipynb) |
 | Held-out and scale, Parts A and B | [DSA_Latent_Gate_HeldOut_Scale_Colab.ipynb](notebooks/DSA_Latent_Gate_HeldOut_Scale_Colab.ipynb) |
 | Amendment 1, B3 and Part C | [DSA_Latent_Gate_Anchor_PartC_Colab.ipynb](notebooks/DSA_Latent_Gate_Anchor_PartC_Colab.ipynb), [DSA_Latent_Gate_PartC_Colab.ipynb](notebooks/DSA_Latent_Gate_PartC_Colab.ipynb) (Part C only) |
+| Confirmation on ASDiv ([plan](results/latent_gate/confirm/PLAN.md); not yet run) | [DSA_Latent_Gate_Confirm_Colab.ipynb](notebooks/DSA_Latent_Gate_Confirm_Colab.ipynb) |
 
 The CODI trail, the copy test and Stage 0 ran locally on Apple MPS; their commands are in
 [CODI_TRAIL.md](docs/CODI_TRAIL.md#reproduce) and [scripts/latent_gate/evidence/README.md](scripts/latent_gate/evidence/README.md),

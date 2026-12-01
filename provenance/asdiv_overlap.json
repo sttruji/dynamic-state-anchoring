@@ -1,0 +1,2061 @@
+{
+ "asdiv": {
+  "bytes": 947401,
+  "problems": 2305,
+  "sha256": "ef8904068482919ac48c8eeaaf6df344b8a308ba66d048c2d4d87eab82dc4929",
+  "url": "https://raw.githubusercontent.com/chaochun/nlu-asdiv-dataset/883f90a9a65bf00304ba8f37423910fe743abc47/dataset/ASDiv.xml"
+ },
+ "counts": {
+  "duplicate within ASDiv": 1,
+  "exact": 60,
+  "kept": 2031,
+  "near-copy": 43,
+  "not one number": 146,
+  "variant": 24
+ },
+ "excluded": [
+  {
+   "jaccard": 0.8421,
+   "reason": "near-copy",
+   "source": "svamp/test",
+   "source_id": "nluds-0021"
+  },
+  {
+   "answer": "Mrs. Hilt",
+   "reason": "not one number",
+   "source_id": "nluds-0030"
+  },
+  {
+   "jaccard": 0.625,
+   "reason": "variant",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-0037"
+  },
+  {
+   "jaccard": 0.5263,
+   "reason": "variant",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-0048"
+  },
+  {
+   "answer": "Yes",
+   "reason": "not one number",
+   "source_id": "nluds-0076"
+  },
+  {
+   "jaccard": 0.8333,
+   "reason": "near-copy",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-0145"
+  },
+  {
+   "jaccard": 0.5238,
+   "reason": "variant",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-0153"
+  },
+  {
+   "answer": "Purple",
+   "reason": "not one number",
+   "source_id": "nluds-0164"
+  },
+  {
+   "answer": "3:30 p.m.",
+   "reason": "not one number",
+   "source_id": "nluds-0166"
+  },
+  {
+   "answer": "February 3rd",
+   "reason": "not one number",
+   "source_id": "nluds-0167"
+  },
+  {
+   "answer": "Yes",
+   "reason": "not one number",
+   "source_id": "nluds-0171"
+  },
+  {
+   "answer": "Yes",
+   "reason": "not one number",
+   "source_id": "nluds-0173"
+  },
+  {
+   "jaccard": 0.5333,
+   "reason": "variant",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-0174"
+  },
+  {
+   "answer": "5:45",
+   "reason": "not one number",
+   "source_id": "nluds-0175"
+  },
+  {
+   "answer": "12:50",
+   "reason": "not one number",
+   "source_id": "nluds-0183"
+  },
+  {
+   "answer": "No",
+   "reason": "not one number",
+   "source_id": "nluds-0184"
+  },
+  {
+   "answer": "6th",
+   "reason": "not one number",
+   "source_id": "nluds-0189"
+  },
+  {
+   "answer": "No",
+   "reason": "not one number",
+   "source_id": "nluds-0190"
+  },
+  {
+   "answer": "1st",
+   "reason": "not one number",
+   "source_id": "nluds-0195"
+  },
+  {
+   "answer": "Bryan",
+   "reason": "not one number",
+   "source_id": "nluds-0196"
+  },
+  {
+   "answer": "6:10",
+   "reason": "not one number",
+   "source_id": "nluds-0198"
+  },
+  {
+   "answer": "8:15",
+   "reason": "not one number",
+   "source_id": "nluds-0199"
+  },
+  {
+   "jaccard": 0.8,
+   "reason": "near-copy",
+   "source": "svamp/train",
+   "source_id": "nluds-0251"
+  },
+  {
+   "jaccard": 0.8485,
+   "reason": "near-copy",
+   "source": "svamp/train",
+   "source_id": "nluds-0259"
+  },
+  {
+   "jaccard": 0.8182,
+   "reason": "near-copy",
+   "source": "svamp/test",
+   "source_id": "nluds-0319"
+  },
+  {
+   "jaccard": 0.931,
+   "reason": "near-copy",
+   "source": "svamp/train",
+   "source_id": "nluds-0383"
+  },
+  {
+   "jaccard": 0.8065,
+   "reason": "near-copy",
+   "source": "svamp/train",
+   "source_id": "nluds-0438"
+  },
+  {
+   "jaccard": 0.8378,
+   "reason": "near-copy",
+   "source": "svamp/train",
+   "source_id": "nluds-0439"
+  },
+  {
+   "jaccard": 0.5357,
+   "reason": "variant",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-0515"
+  },
+  {
+   "jaccard": 0.8095,
+   "reason": "near-copy",
+   "source": "svamp/test",
+   "source_id": "nluds-0592"
+  },
+  {
+   "answer": "Rug B",
+   "reason": "not one number",
+   "source_id": "nluds-0633"
+  },
+  {
+   "jaccard": 0.7143,
+   "reason": "variant",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-0634"
+  },
+  {
+   "jaccard": 0.6875,
+   "reason": "variant",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-0650"
+  },
+  {
+   "jaccard": 0.8125,
+   "reason": "near-copy",
+   "source": "gsm_hard/gsmhardv2",
+   "source_id": "nluds-0664"
+  },
+  {
+   "jaccard": 0.8065,
+   "reason": "near-copy",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-0667"
+  },
+  {
+   "of": "nluds-0676",
+   "reason": "duplicate within ASDiv",
+   "source_id": "nluds-0677"
+  },
+  {
+   "jaccard": 0.5,
+   "reason": "variant",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-0687"
+  },
+  {
+   "jaccard": 0.55,
+   "reason": "variant",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-0729"
+  },
+  {
+   "jaccard": 0.8182,
+   "reason": "near-copy",
+   "source": "svamp/train",
+   "source_id": "nluds-0737"
+  },
+  {
+   "answer": "Cesar's toothbrush",
+   "reason": "not one number",
+   "source_id": "nluds-0824"
+  },
+  {
+   "answer": "Sara",
+   "reason": "not one number",
+   "source_id": "nluds-0825"
+  },
+  {
+   "answer": "John",
+   "reason": "not one number",
+   "source_id": "nluds-0826"
+  },
+  {
+   "answer": "Harry",
+   "reason": "not one number",
+   "source_id": "nluds-0827"
+  },
+  {
+   "answer": "John",
+   "reason": "not one number",
+   "source_id": "nluds-0828"
+  },
+  {
+   "answer": "Alex",
+   "reason": "not one number",
+   "source_id": "nluds-0829"
+  },
+  {
+   "answer": "Jim",
+   "reason": "not one number",
+   "source_id": "nluds-0830"
+  },
+  {
+   "answer": "Jimmy",
+   "reason": "not one number",
+   "source_id": "nluds-0831"
+  },
+  {
+   "answer": "11:30",
+   "reason": "not one number",
+   "source_id": "nluds-0839"
+  },
+  {
+   "answer": "14:55",
+   "reason": "not one number",
+   "source_id": "nluds-0840"
+  },
+  {
+   "answer": "20:13",
+   "reason": "not one number",
+   "source_id": "nluds-0841"
+  },
+  {
+   "answer": "3:45",
+   "reason": "not one number",
+   "source_id": "nluds-0842"
+  },
+  {
+   "answer": "12:10",
+   "reason": "not one number",
+   "source_id": "nluds-0843"
+  },
+  {
+   "answer": "14:10",
+   "reason": "not one number",
+   "source_id": "nluds-0844"
+  },
+  {
+   "answer": "17:03",
+   "reason": "not one number",
+   "source_id": "nluds-0845"
+  },
+  {
+   "answer": "9:24",
+   "reason": "not one number",
+   "source_id": "nluds-0846"
+  },
+  {
+   "answer": "15:55",
+   "reason": "not one number",
+   "source_id": "nluds-0847"
+  },
+  {
+   "answer": "5:6",
+   "reason": "not one number",
+   "source_id": "nluds-0850"
+  },
+  {
+   "answer": "3:4",
+   "reason": "not one number",
+   "source_id": "nluds-0851"
+  },
+  {
+   "answer": "4:5",
+   "reason": "not one number",
+   "source_id": "nluds-0852"
+  },
+  {
+   "answer": "2:3",
+   "reason": "not one number",
+   "source_id": "nluds-0853"
+  },
+  {
+   "answer": "3:4",
+   "reason": "not one number",
+   "source_id": "nluds-0854"
+  },
+  {
+   "answer": "2:3",
+   "reason": "not one number",
+   "source_id": "nluds-0855"
+  },
+  {
+   "answer": "3:5",
+   "reason": "not one number",
+   "source_id": "nluds-0856"
+  },
+  {
+   "answer": "9:10",
+   "reason": "not one number",
+   "source_id": "nluds-0857"
+  },
+  {
+   "answer": "17:12",
+   "reason": "not one number",
+   "source_id": "nluds-0858"
+  },
+  {
+   "answer": "2:5",
+   "reason": "not one number",
+   "source_id": "nluds-0859"
+  },
+  {
+   "answer": "6:7",
+   "reason": "not one number",
+   "source_id": "nluds-0860"
+  },
+  {
+   "answer": "3:4",
+   "reason": "not one number",
+   "source_id": "nluds-0861"
+  },
+  {
+   "jaccard": 0.619,
+   "reason": "variant",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-0862"
+  },
+  {
+   "answer": "The 60th caller.",
+   "reason": "not one number",
+   "source_id": "nluds-0868"
+  },
+  {
+   "jaccard": 0.8095,
+   "reason": "near-copy",
+   "source": "svamp/train",
+   "source_id": "nluds-1044"
+  },
+  {
+   "jaccard": 0.8095,
+   "reason": "near-copy",
+   "source": "svamp/train",
+   "source_id": "nluds-1045"
+  },
+  {
+   "answer": "The men's track team",
+   "reason": "not one number",
+   "source_id": "nluds-1046"
+  },
+  {
+   "answer": "Fall",
+   "reason": "not one number",
+   "source_id": "nluds-1047"
+  },
+  {
+   "answer": "Lisa's soccer team",
+   "reason": "not one number",
+   "source_id": "nluds-1048"
+  },
+  {
+   "answer": "Shannon",
+   "reason": "not one number",
+   "source_id": "nluds-1049"
+  },
+  {
+   "answer": "Ezra's class",
+   "reason": "not one number",
+   "source_id": "nluds-1050"
+  },
+  {
+   "answer": "Mrs. Doyle's class",
+   "reason": "not one number",
+   "source_id": "nluds-1051"
+  },
+  {
+   "answer": "Jacob's punch recipe",
+   "reason": "not one number",
+   "source_id": "nluds-1052"
+  },
+  {
+   "answer": "They are equal",
+   "reason": "not one number",
+   "source_id": "nluds-1053"
+  },
+  {
+   "answer": "Daniel's pizza restaurant",
+   "reason": "not one number",
+   "source_id": "nluds-1054"
+  },
+  {
+   "answer": "They are equal",
+   "reason": "not one number",
+   "source_id": "nluds-1055"
+  },
+  {
+   "answer": "This year",
+   "reason": "not one number",
+   "source_id": "nluds-1056"
+  },
+  {
+   "answer": "Jesse's class",
+   "reason": "not one number",
+   "source_id": "nluds-1057"
+  },
+  {
+   "answer": "They are equal",
+   "reason": "not one number",
+   "source_id": "nluds-1058"
+  },
+  {
+   "answer": "The Cooper wedding",
+   "reason": "not one number",
+   "source_id": "nluds-1059"
+  },
+  {
+   "answer": "The first rest stop",
+   "reason": "not one number",
+   "source_id": "nluds-1060"
+  },
+  {
+   "answer": "Westford location",
+   "reason": "not one number",
+   "source_id": "nluds-1061"
+  },
+  {
+   "answer": "They are equal",
+   "reason": "not one number",
+   "source_id": "nluds-1062"
+  },
+  {
+   "answer": "Georgetown Middle School",
+   "reason": "not one number",
+   "source_id": "nluds-1063"
+  },
+  {
+   "jaccard": 0.8333,
+   "reason": "near-copy",
+   "source": "svamp/test",
+   "source_id": "nluds-1090"
+  },
+  {
+   "answer": "11:45 p.m.",
+   "reason": "not one number",
+   "source_id": "nluds-1110"
+  },
+  {
+   "answer": "11:55 p.m. on 24 December 2014.",
+   "reason": "not one number",
+   "source_id": "nluds-1111"
+  },
+  {
+   "jaccard": 0.6087,
+   "reason": "variant",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-1114"
+  },
+  {
+   "answer": "9:7",
+   "reason": "not one number",
+   "source_id": "nluds-1132"
+  },
+  {
+   "answer": "19:31",
+   "reason": "not one number",
+   "source_id": "nluds-1137"
+  },
+  {
+   "answer": "13:1",
+   "reason": "not one number",
+   "source_id": "nluds-1138"
+  },
+  {
+   "answer": "20:7",
+   "reason": "not one number",
+   "source_id": "nluds-1139"
+  },
+  {
+   "answer": "11:9",
+   "reason": "not one number",
+   "source_id": "nluds-1140"
+  },
+  {
+   "answer": "9:41",
+   "reason": "not one number",
+   "source_id": "nluds-1141"
+  },
+  {
+   "answer": "7:50",
+   "reason": "not one number",
+   "source_id": "nluds-1142"
+  },
+  {
+   "answer": "22:15",
+   "reason": "not one number",
+   "source_id": "nluds-1143"
+  },
+  {
+   "answer": "11:13",
+   "reason": "not one number",
+   "source_id": "nluds-1144"
+  },
+  {
+   "answer": "9:43",
+   "reason": "not one number",
+   "source_id": "nluds-1145"
+  },
+  {
+   "answer": "1:7",
+   "reason": "not one number",
+   "source_id": "nluds-1146"
+  },
+  {
+   "answer": "11:17",
+   "reason": "not one number",
+   "source_id": "nluds-1147"
+  },
+  {
+   "answer": "27:2",
+   "reason": "not one number",
+   "source_id": "nluds-1148"
+  },
+  {
+   "answer": "3:14",
+   "reason": "not one number",
+   "source_id": "nluds-1149"
+  },
+  {
+   "answer": "2:13",
+   "reason": "not one number",
+   "source_id": "nluds-1150"
+  },
+  {
+   "answer": "Clara",
+   "reason": "not one number",
+   "source_id": "nluds-1161"
+  },
+  {
+   "answer": "Mabel",
+   "reason": "not one number",
+   "source_id": "nluds-1162"
+  },
+  {
+   "answer": "Adams County College",
+   "reason": "not one number",
+   "source_id": "nluds-1163"
+  },
+  {
+   "answer": "Leon",
+   "reason": "not one number",
+   "source_id": "nluds-1164"
+  },
+  {
+   "answer": "Richard's recipe",
+   "reason": "not one number",
+   "source_id": "nluds-1165"
+  },
+  {
+   "answer": "History",
+   "reason": "not one number",
+   "source_id": "nluds-1166"
+  },
+  {
+   "answer": "Yardley",
+   "reason": "not one number",
+   "source_id": "nluds-1167"
+  },
+  {
+   "answer": "They are equal",
+   "reason": "not one number",
+   "source_id": "nluds-1168"
+  },
+  {
+   "answer": "Jake's stables",
+   "reason": "not one number",
+   "source_id": "nluds-1169"
+  },
+  {
+   "answer": "Ivan",
+   "reason": "not one number",
+   "source_id": "nluds-1170"
+  },
+  {
+   "answer": "11; 12; 13",
+   "reason": "not one number",
+   "source_id": "nluds-1310"
+  },
+  {
+   "answer": "5/2",
+   "reason": "not one number",
+   "source_id": "nluds-1312"
+  },
+  {
+   "answer": "8; 40",
+   "reason": "not one number",
+   "source_id": "nluds-1317"
+  },
+  {
+   "answer": "9; 11",
+   "reason": "not one number",
+   "source_id": "nluds-1322"
+  },
+  {
+   "jaccard": 0.5625,
+   "reason": "variant",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-1325"
+  },
+  {
+   "answer": "60; 72",
+   "reason": "not one number",
+   "source_id": "nluds-1326"
+  },
+  {
+   "answer": "3/7",
+   "reason": "not one number",
+   "source_id": "nluds-1328"
+  },
+  {
+   "answer": "84; 14",
+   "reason": "not one number",
+   "source_id": "nluds-1329"
+  },
+  {
+   "answer": "2; 6",
+   "reason": "not one number",
+   "source_id": "nluds-1330"
+  },
+  {
+   "answer": "-(1/3)",
+   "reason": "not one number",
+   "source_id": "nluds-1331"
+  },
+  {
+   "answer": "5/2",
+   "reason": "not one number",
+   "source_id": "nluds-1333"
+  },
+  {
+   "answer": "18; 12",
+   "reason": "not one number",
+   "source_id": "nluds-1349"
+  },
+  {
+   "jaccard": 0.9,
+   "reason": "near-copy",
+   "source": "svamp/train",
+   "source_id": "nluds-1379"
+  },
+  {
+   "jaccard": 0.8333,
+   "reason": "near-copy",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-1390"
+  },
+  {
+   "jaccard": 0.8095,
+   "reason": "near-copy",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-1393"
+  },
+  {
+   "answer": "31; 21",
+   "reason": "not one number",
+   "source_id": "nluds-1403"
+  },
+  {
+   "answer": "7; 8; 9",
+   "reason": "not one number",
+   "source_id": "nluds-1406"
+  },
+  {
+   "answer": "13; 39",
+   "reason": "not one number",
+   "source_id": "nluds-1441"
+  },
+  {
+   "answer": "7/9",
+   "reason": "not one number",
+   "source_id": "nluds-1443"
+  },
+  {
+   "answer": "5/13",
+   "reason": "not one number",
+   "source_id": "nluds-1444"
+  },
+  {
+   "answer": "4; 2",
+   "reason": "not one number",
+   "source_id": "nluds-1449"
+  },
+  {
+   "answer": "4/7",
+   "reason": "not one number",
+   "source_id": "nluds-1450"
+  },
+  {
+   "answer": "11; 24",
+   "reason": "not one number",
+   "source_id": "nluds-1451"
+  },
+  {
+   "answer": "24; 32",
+   "reason": "not one number",
+   "source_id": "nluds-1452"
+  },
+  {
+   "answer": "25/3",
+   "reason": "not one number",
+   "source_id": "nluds-1456"
+  },
+  {
+   "answer": "80; 82; 84",
+   "reason": "not one number",
+   "source_id": "nluds-1457"
+  },
+  {
+   "jaccard": 0.5217,
+   "reason": "variant",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-1462"
+  },
+  {
+   "answer": "9; 11; 13",
+   "reason": "not one number",
+   "source_id": "nluds-1468"
+  },
+  {
+   "jaccard": 0.5625,
+   "reason": "variant",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-1488"
+  },
+  {
+   "answer": "Ted",
+   "reason": "not one number",
+   "source_id": "nluds-1491"
+  },
+  {
+   "answer": "1/6",
+   "reason": "not one number",
+   "source_id": "nluds-1496"
+  },
+  {
+   "jaccard": 0.5263,
+   "reason": "variant",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-1526"
+  },
+  {
+   "jaccard": 0.5882,
+   "reason": "variant",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-1530"
+  },
+  {
+   "jaccard": 0.5,
+   "reason": "variant",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-1532"
+  },
+  {
+   "jaccard": 0.55,
+   "reason": "variant",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-1615"
+  },
+  {
+   "jaccard": 0.5455,
+   "reason": "variant",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-1629"
+  },
+  {
+   "jaccard": 0.6316,
+   "reason": "variant",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-1636"
+  },
+  {
+   "jaccard": 0.5,
+   "reason": "variant",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-1638"
+  },
+  {
+   "answer": "7:6",
+   "reason": "not one number",
+   "source_id": "nluds-1648"
+  },
+  {
+   "jaccard": 0.5,
+   "reason": "variant",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-1649"
+  },
+  {
+   "answer": "3:2",
+   "reason": "not one number",
+   "source_id": "nluds-1650"
+  },
+  {
+   "answer": "10:3",
+   "reason": "not one number",
+   "source_id": "nluds-1652"
+  },
+  {
+   "answer": "9:8",
+   "reason": "not one number",
+   "source_id": "nluds-1654"
+  },
+  {
+   "answer": "4:3",
+   "reason": "not one number",
+   "source_id": "nluds-1656"
+  },
+  {
+   "answer": "7:4",
+   "reason": "not one number",
+   "source_id": "nluds-1659"
+  },
+  {
+   "answer": "6:1",
+   "reason": "not one number",
+   "source_id": "nluds-1665"
+  },
+  {
+   "answer": "9:2",
+   "reason": "not one number",
+   "source_id": "nluds-1666"
+  },
+  {
+   "answer": "5:1",
+   "reason": "not one number",
+   "source_id": "nluds-1670"
+  },
+  {
+   "answer": "9:4",
+   "reason": "not one number",
+   "source_id": "nluds-1674"
+  },
+  {
+   "answer": "9:5",
+   "reason": "not one number",
+   "source_id": "nluds-1679"
+  },
+  {
+   "answer": "7:6",
+   "reason": "not one number",
+   "source_id": "nluds-1680"
+  },
+  {
+   "answer": "10:1",
+   "reason": "not one number",
+   "source_id": "nluds-1688"
+  },
+  {
+   "answer": "7:1",
+   "reason": "not one number",
+   "source_id": "nluds-1689"
+  },
+  {
+   "answer": "9:7",
+   "reason": "not one number",
+   "source_id": "nluds-1690"
+  },
+  {
+   "answer": "5:1",
+   "reason": "not one number",
+   "source_id": "nluds-1692"
+  },
+  {
+   "answer": "Book store",
+   "reason": "not one number",
+   "source_id": "nluds-1695"
+  },
+  {
+   "answer": "Hamburger",
+   "reason": "not one number",
+   "source_id": "nluds-1699"
+  },
+  {
+   "answer": "Monday",
+   "reason": "not one number",
+   "source_id": "nluds-1700"
+  },
+  {
+   "answer": "Red",
+   "reason": "not one number",
+   "source_id": "nluds-1701"
+  },
+  {
+   "answer": "October",
+   "reason": "not one number",
+   "source_id": "nluds-1702"
+  },
+  {
+   "answer": "Online",
+   "reason": "not one number",
+   "source_id": "nluds-1703"
+  },
+  {
+   "answer": "Market",
+   "reason": "not one number",
+   "source_id": "nluds-1706"
+  },
+  {
+   "answer": "Chicken finger",
+   "reason": "not one number",
+   "source_id": "nluds-1708"
+  },
+  {
+   "answer": "Vendor 2",
+   "reason": "not one number",
+   "source_id": "nluds-1709"
+  },
+  {
+   "answer": "Brand B",
+   "reason": "not one number",
+   "source_id": "nluds-1710"
+  },
+  {
+   "answer": "Red",
+   "reason": "not one number",
+   "source_id": "nluds-1714"
+  },
+  {
+   "jaccard": 0.5,
+   "reason": "variant",
+   "source": "svamp/train",
+   "source_id": "nluds-1771"
+  },
+  {
+   "jaccard": 0.6538,
+   "reason": "variant",
+   "source": "gsm8k_aug/train",
+   "source_id": "nluds-1827"
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-1993",
+   "sources": [
+    "multiarith/test"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-1994",
+   "sources": [
+    "multiarith/test"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-1995",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-1996",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-1997",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-1998",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-1999",
+   "sources": [
+    "multiarith/test"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2000",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2001",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2002",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2003",
+   "sources": [
+    "multiarith/test"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2004",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2005",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2006",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2007",
+   "sources": [
+    "multiarith/test"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2008",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2009",
+   "sources": [
+    "multiarith/test"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2010",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2011",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2012",
+   "sources": [
+    "multiarith/test"
+   ]
+  },
+  {
+   "answer": "9:03:36 a.m.",
+   "reason": "not one number",
+   "source_id": "nluds-2060"
+  },
+  {
+   "answer": "6:01:00 p.m.",
+   "reason": "not one number",
+   "source_id": "nluds-2068"
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2166",
+   "sources": [
+    "multiarith/test"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2167",
+   "sources": [
+    "multiarith/test"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2168",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2169",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2170",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2171",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2172",
+   "sources": [
+    "multiarith/test"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2173",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2174",
+   "sources": [
+    "multiarith/test"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2175",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2176",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2177",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2178",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2179",
+   "sources": [
+    "multiarith/test"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2180",
+   "sources": [
+    "multiarith/test"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2181",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2182",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2183",
+   "sources": [
+    "multiarith/test"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2184",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2185",
+   "sources": [
+    "multiarith/test"
+   ]
+  },
+  {
+   "jaccard": 0.8065,
+   "reason": "near-copy",
+   "source": "multiarith/test",
+   "source_id": "nluds-2187"
+  },
+  {
+   "jaccard": 0.8333,
+   "reason": "near-copy",
+   "source": "multiarith/test",
+   "source_id": "nluds-2189"
+  },
+  {
+   "jaccard": 0.8235,
+   "reason": "near-copy",
+   "source": "multiarith/train",
+   "source_id": "nluds-2193"
+  },
+  {
+   "jaccard": 0.8333,
+   "reason": "near-copy",
+   "source": "multiarith/train",
+   "source_id": "nluds-2194"
+  },
+  {
+   "jaccard": 0.8611,
+   "reason": "near-copy",
+   "source": "multiarith/train",
+   "source_id": "nluds-2197"
+  },
+  {
+   "jaccard": 0.8667,
+   "reason": "near-copy",
+   "source": "multiarith/test",
+   "source_id": "nluds-2198"
+  },
+  {
+   "jaccard": 0.8235,
+   "reason": "near-copy",
+   "source": "multiarith/train",
+   "source_id": "nluds-2206"
+  },
+  {
+   "jaccard": 0.8,
+   "reason": "near-copy",
+   "source": "multiarith/train",
+   "source_id": "nluds-2208"
+  },
+  {
+   "jaccard": 0.9259,
+   "reason": "near-copy",
+   "source": "multiarith/train",
+   "source_id": "nluds-2209"
+  },
+  {
+   "jaccard": 0.8421,
+   "reason": "near-copy",
+   "source": "multiarith/test",
+   "source_id": "nluds-2210"
+  },
+  {
+   "jaccard": 0.8621,
+   "reason": "near-copy",
+   "source": "multiarith/test",
+   "source_id": "nluds-2211"
+  },
+  {
+   "jaccard": 0.8621,
+   "reason": "near-copy",
+   "source": "multiarith/train",
+   "source_id": "nluds-2213"
+  },
+  {
+   "jaccard": 0.8182,
+   "reason": "near-copy",
+   "source": "multiarith/test",
+   "source_id": "nluds-2215"
+  },
+  {
+   "jaccard": 0.8182,
+   "reason": "near-copy",
+   "source": "multiarith/train",
+   "source_id": "nluds-2216"
+  },
+  {
+   "jaccard": 0.8621,
+   "reason": "near-copy",
+   "source": "multiarith/train",
+   "source_id": "nluds-2217"
+  },
+  {
+   "jaccard": 0.8519,
+   "reason": "near-copy",
+   "source": "multiarith/test",
+   "source_id": "nluds-2218"
+  },
+  {
+   "jaccard": 0.8125,
+   "reason": "near-copy",
+   "source": "multiarith/train",
+   "source_id": "nluds-2219"
+  },
+  {
+   "jaccard": 0.8667,
+   "reason": "near-copy",
+   "source": "multiarith/train",
+   "source_id": "nluds-2220"
+  },
+  {
+   "jaccard": 0.8462,
+   "reason": "near-copy",
+   "source": "multiarith/train",
+   "source_id": "nluds-2221"
+  },
+  {
+   "jaccard": 0.9091,
+   "reason": "near-copy",
+   "source": "multiarith/train",
+   "source_id": "nluds-2222"
+  },
+  {
+   "jaccard": 0.8065,
+   "reason": "near-copy",
+   "source": "multiarith/train",
+   "source_id": "nluds-2228"
+  },
+  {
+   "jaccard": 0.8,
+   "reason": "near-copy",
+   "source": "multiarith/test",
+   "source_id": "nluds-2231"
+  },
+  {
+   "jaccard": 0.8333,
+   "reason": "near-copy",
+   "source": "multiarith/test",
+   "source_id": "nluds-2234"
+  },
+  {
+   "jaccard": 0.8,
+   "reason": "near-copy",
+   "source": "multiarith/test",
+   "source_id": "nluds-2240"
+  },
+  {
+   "jaccard": 0.8205,
+   "reason": "near-copy",
+   "source": "multiarith/train",
+   "source_id": "nluds-2242"
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2243",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2244",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2245",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2246",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2247",
+   "sources": [
+    "multiarith/test"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2248",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2249",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2250",
+   "sources": [
+    "multiarith/test"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2251",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2252",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2253",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2254",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2255",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2256",
+   "sources": [
+    "multiarith/test"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2257",
+   "sources": [
+    "multiarith/test"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2258",
+   "sources": [
+    "multiarith/test"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2259",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2260",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2261",
+   "sources": [
+    "multiarith/train"
+   ]
+  },
+  {
+   "reason": "exact",
+   "source_id": "nluds-2262",
+   "sources": [
+    "multiarith/train"
+   ]
+  }
+ ],
+ "rules": {
+  "near_copy_jaccard": 0.8,
+  "numeric_answer": "^(-?\\d+(?:\\.\\d+)?)(?:\\s+\\(.*\\))?$",
+  "variant_jaccard_same_numbers": 0.5
+ },
+ "schema": "asdiv_overlap_v1",
+ "svamp_related_kept": [
+  {
+   "jaccard": 0.5294,
+   "source_id": "nluds-0001"
+  },
+  {
+   "jaccard": 0.6842,
+   "source_id": "nluds-0004"
+  },
+  {
+   "jaccard": 0.7143,
+   "source_id": "nluds-0005"
+  },
+  {
+   "jaccard": 0.625,
+   "source_id": "nluds-0009"
+  },
+  {
+   "jaccard": 0.7333,
+   "source_id": "nluds-0012"
+  },
+  {
+   "jaccard": 0.6667,
+   "source_id": "nluds-0017"
+  },
+  {
+   "jaccard": 0.5455,
+   "source_id": "nluds-0027"
+  },
+  {
+   "jaccard": 0.52,
+   "source_id": "nluds-0056"
+  },
+  {
+   "jaccard": 0.7037,
+   "source_id": "nluds-0058"
+  },
+  {
+   "jaccard": 0.6316,
+   "source_id": "nluds-0061"
+  },
+  {
+   "jaccard": 0.6667,
+   "source_id": "nluds-0066"
+  },
+  {
+   "jaccard": 0.6316,
+   "source_id": "nluds-0072"
+  },
+  {
+   "jaccard": 0.7368,
+   "source_id": "nluds-0077"
+  },
+  {
+   "jaccard": 0.7619,
+   "source_id": "nluds-0104"
+  },
+  {
+   "jaccard": 0.7692,
+   "source_id": "nluds-0127"
+  },
+  {
+   "jaccard": 0.6,
+   "source_id": "nluds-0132"
+  },
+  {
+   "jaccard": 0.7647,
+   "source_id": "nluds-0141"
+  },
+  {
+   "jaccard": 0.7,
+   "source_id": "nluds-0180"
+  },
+  {
+   "jaccard": 0.65,
+   "source_id": "nluds-0188"
+  },
+  {
+   "jaccard": 0.7647,
+   "source_id": "nluds-0279"
+  },
+  {
+   "jaccard": 0.7941,
+   "source_id": "nluds-0281"
+  },
+  {
+   "jaccard": 0.65,
+   "source_id": "nluds-0327"
+  },
+  {
+   "jaccard": 0.7857,
+   "source_id": "nluds-0379"
+  },
+  {
+   "jaccard": 0.7879,
+   "source_id": "nluds-0428"
+  },
+  {
+   "jaccard": 0.7407,
+   "source_id": "nluds-0433"
+  },
+  {
+   "jaccard": 0.6296,
+   "source_id": "nluds-0440"
+  },
+  {
+   "jaccard": 0.7083,
+   "source_id": "nluds-0443"
+  },
+  {
+   "jaccard": 0.6667,
+   "source_id": "nluds-0477"
+  },
+  {
+   "jaccard": 0.6923,
+   "source_id": "nluds-0485"
+  },
+  {
+   "jaccard": 0.6944,
+   "source_id": "nluds-0522"
+  },
+  {
+   "jaccard": 0.6,
+   "source_id": "nluds-0537"
+  },
+  {
+   "jaccard": 0.7917,
+   "source_id": "nluds-0543"
+  },
+  {
+   "jaccard": 0.65,
+   "source_id": "nluds-0549"
+  },
+  {
+   "jaccard": 0.7778,
+   "source_id": "nluds-0558"
+  },
+  {
+   "jaccard": 0.6333,
+   "source_id": "nluds-0566"
+  },
+  {
+   "jaccard": 0.6,
+   "source_id": "nluds-0574"
+  },
+  {
+   "jaccard": 0.7576,
+   "source_id": "nluds-0582"
+  },
+  {
+   "jaccard": 0.7619,
+   "source_id": "nluds-0597"
+  },
+  {
+   "jaccard": 0.7143,
+   "source_id": "nluds-0603"
+  },
+  {
+   "jaccard": 0.7222,
+   "source_id": "nluds-0733"
+  },
+  {
+   "jaccard": 0.7727,
+   "source_id": "nluds-0895"
+  },
+  {
+   "jaccard": 0.5,
+   "source_id": "nluds-0940"
+  },
+  {
+   "jaccard": 0.7778,
+   "source_id": "nluds-0958"
+  },
+  {
+   "jaccard": 0.75,
+   "source_id": "nluds-0961"
+  },
+  {
+   "jaccard": 0.5882,
+   "source_id": "nluds-1031"
+  },
+  {
+   "jaccard": 0.6957,
+   "source_id": "nluds-1041"
+  },
+  {
+   "jaccard": 0.5294,
+   "source_id": "nluds-1355"
+  },
+  {
+   "jaccard": 0.6071,
+   "source_id": "nluds-1362"
+  },
+  {
+   "jaccard": 0.7667,
+   "source_id": "nluds-1366"
+  },
+  {
+   "jaccard": 0.7143,
+   "source_id": "nluds-1368"
+  },
+  {
+   "jaccard": 0.625,
+   "source_id": "nluds-1372"
+  },
+  {
+   "jaccard": 0.5,
+   "source_id": "nluds-1375"
+  },
+  {
+   "jaccard": 0.7692,
+   "source_id": "nluds-1376"
+  },
+  {
+   "jaccard": 0.5312,
+   "source_id": "nluds-1580"
+  },
+  {
+   "jaccard": 0.52,
+   "source_id": "nluds-1585"
+  },
+  {
+   "jaccard": 0.6333,
+   "source_id": "nluds-1586"
+  },
+  {
+   "jaccard": 0.5,
+   "source_id": "nluds-1588"
+  },
+  {
+   "jaccard": 0.7667,
+   "source_id": "nluds-1591"
+  },
+  {
+   "jaccard": 0.7,
+   "source_id": "nluds-1595"
+  },
+  {
+   "jaccard": 0.72,
+   "source_id": "nluds-1597"
+  },
+  {
+   "jaccard": 0.7586,
+   "source_id": "nluds-1598"
+  },
+  {
+   "jaccard": 0.6207,
+   "source_id": "nluds-1602"
+  },
+  {
+   "jaccard": 0.72,
+   "source_id": "nluds-1604"
+  },
+  {
+   "jaccard": 0.7778,
+   "source_id": "nluds-1718"
+  },
+  {
+   "jaccard": 0.7391,
+   "source_id": "nluds-1732"
+  },
+  {
+   "jaccard": 0.6923,
+   "source_id": "nluds-1735"
+  },
+  {
+   "jaccard": 0.5769,
+   "source_id": "nluds-1736"
+  },
+  {
+   "jaccard": 0.7917,
+   "source_id": "nluds-1738"
+  },
+  {
+   "jaccard": 0.7857,
+   "source_id": "nluds-1741"
+  },
+  {
+   "jaccard": 0.6923,
+   "source_id": "nluds-1764"
+  },
+  {
+   "jaccard": 0.6522,
+   "source_id": "nluds-1774"
+  },
+  {
+   "jaccard": 0.75,
+   "source_id": "nluds-1779"
+  },
+  {
+   "jaccard": 0.7857,
+   "source_id": "nluds-1798"
+  },
+  {
+   "jaccard": 0.7407,
+   "source_id": "nluds-1811"
+  },
+  {
+   "jaccard": 0.7727,
+   "source_id": "nluds-1818"
+  },
+  {
+   "jaccard": 0.6087,
+   "source_id": "nluds-1819"
+  },
+  {
+   "jaccard": 0.7419,
+   "source_id": "nluds-1833"
+  },
+  {
+   "jaccard": 0.7037,
+   "source_id": "nluds-1840"
+  },
+  {
+   "jaccard": 0.7308,
+   "source_id": "nluds-1841"
+  },
+  {
+   "jaccard": 0.5417,
+   "source_id": "nluds-1846"
+  },
+  {
+   "jaccard": 0.5,
+   "source_id": "nluds-1849"
+  },
+  {
+   "jaccard": 0.5556,
+   "source_id": "nluds-1853"
+  },
+  {
+   "jaccard": 0.6818,
+   "source_id": "nluds-1854"
+  },
+  {
+   "jaccard": 0.5,
+   "source_id": "nluds-1856"
+  },
+  {
+   "jaccard": 0.5789,
+   "source_id": "nluds-1860"
+  },
+  {
+   "jaccard": 0.6316,
+   "source_id": "nluds-1871"
+  },
+  {
+   "jaccard": 0.7308,
+   "source_id": "nluds-1879"
+  },
+  {
+   "jaccard": 0.6957,
+   "source_id": "nluds-1887"
+  },
+  {
+   "jaccard": 0.5,
+   "source_id": "nluds-1894"
+  },
+  {
+   "jaccard": 0.5926,
+   "source_id": "nluds-1897"
+  },
+  {
+   "jaccard": 0.5217,
+   "source_id": "nluds-1908"
+  },
+  {
+   "jaccard": 0.65,
+   "source_id": "nluds-1913"
+  },
+  {
+   "jaccard": 0.5652,
+   "source_id": "nluds-1915"
+  },
+  {
+   "jaccard": 0.6154,
+   "source_id": "nluds-1927"
+  },
+  {
+   "jaccard": 0.5217,
+   "source_id": "nluds-1932"
+  },
+  {
+   "jaccard": 0.5909,
+   "source_id": "nluds-1942"
+  },
+  {
+   "jaccard": 0.6667,
+   "source_id": "nluds-2117"
+  },
+  {
+   "jaccard": 0.7,
+   "source_id": "nluds-2164"
+  },
+  {
+   "jaccard": 0.5161,
+   "source_id": "nluds-2214"
+  },
+  {
+   "jaccard": 0.56,
+   "source_id": "nluds-2266"
+  },
+  {
+   "jaccard": 0.5862,
+   "source_id": "nluds-2267"
+  },
+  {
+   "jaccard": 0.7727,
+   "source_id": "nluds-2268"
+  },
+  {
+   "jaccard": 0.5625,
+   "source_id": "nluds-2270"
+  },
+  {
+   "jaccard": 0.5714,
+   "source_id": "nluds-2276"
+  },
+  {
+   "jaccard": 0.6,
+   "source_id": "nluds-2278"
+  },
+  {
+   "jaccard": 0.5357,
+   "source_id": "nluds-2279"
+  },
+  {
+   "jaccard": 0.5357,
+   "source_id": "nluds-2280"
+  },
+  {
+   "jaccard": 0.6452,
+   "source_id": "nluds-2282"
+  },
+  {
+   "jaccard": 0.5172,
+   "source_id": "nluds-2283"
+  },
+  {
+   "jaccard": 0.5357,
+   "source_id": "nluds-2285"
+  },
+  {
+   "jaccard": 0.56,
+   "source_id": "nluds-2287"
+  },
+  {
+   "jaccard": 0.5357,
+   "source_id": "nluds-2289"
+  },
+  {
+   "jaccard": 0.72,
+   "source_id": "nluds-2290"
+  },
+  {
+   "jaccard": 0.76,
+   "source_id": "nluds-2294"
+  },
+  {
+   "jaccard": 0.7188,
+   "source_id": "nluds-2298"
+  },
+  {
+   "jaccard": 0.7407,
+   "source_id": "nluds-2300"
+  },
+  {
+   "jaccard": 0.5667,
+   "source_id": "nluds-2301"
+  }
+ ],
+ "used_sources": {
+  "gsm8k_aug/test": 1319,
+  "gsm8k_aug/train": 385624,
+  "gsm8k_aug/valid": 500,
+  "gsm_hard/gsmhardv2": 1319,
+  "multiarith/test": 180,
+  "multiarith/train": 420,
+  "svamp/test": 300,
+  "svamp/train": 700
+ }
+}
